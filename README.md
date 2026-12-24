@@ -1,4 +1,3 @@
-
 # TMS - Hệ thống Quản lý Đào tạo (ICTU)
 
 ## Thông tin dự án
@@ -30,6 +29,6 @@
 - Mỗi Pull Request phải mention ít nhất một issue.
 
 ## Liên kết nhanh
-- Kanban Board
-- Issue Templates
-
+- [Kanban Board](https://github.com/users/dtc245200155/projects/3)
+- [Issue Templates](https://github.com/dtc245200155/tms-requirements/issues/new/choose)
+- [Traceability Matrix](https://github.com/dtc245200155/tms-requirements/wiki/Traceability)
